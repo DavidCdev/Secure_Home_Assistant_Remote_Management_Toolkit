@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secure-home-assistant-remote-management-toolkit"
+version = "0.1.0"
+description = "Toolkit for secure remote management of multiple Home Assistant installations"
+authors = [ { name = "Auto-generated" } ]
+
+[project.dependencies]
+click = "^8.0"
+aiohttp = "^3.8"
+websockets = "^10.0"
+PyYAML = "^6.0"
+pydantic = "^1.10"
+requests = "^2.28"
+pytest = {version = "^7.0", optional = true}
+
+[project.optional-dependencies]
+dev = ["pytest"]

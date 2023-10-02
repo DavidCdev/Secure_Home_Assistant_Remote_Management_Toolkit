@@ -1,0 +1,17 @@
+# Example configuration for SHA RMT
+relay:
+  host: "relay.example.com"
+  port: 8443
+  token: "REPLACE_WITH_SERVER_TOKEN"
+
+instances:
+  - name: "home1"
+    host: "http://localhost:8123"
+    token: "REPLACE_WITH_LONG_LIVED_ACCESS_TOKEN"
+    verify_tls: true
+    tags:
+      - "office"
+  - name: "home2"
+    host: "http://192.168.1.50:8123"
+    token: "ANOTHER_TOKEN"
+    verify_tls: false
