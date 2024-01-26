@@ -19,3 +19,4 @@ def record(action: str, actor: str = "tool", details: dict = None):
     with AUDIT_FILE.open("a", encoding="utf-8") as f:
         f.write(str(entry) + "\n")
     return entry
+
