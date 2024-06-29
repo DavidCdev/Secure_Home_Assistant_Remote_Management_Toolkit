@@ -39,3 +39,4 @@ async def get_camera_status(instance):
                 r['image_ok'] = False
         result.append(r)
     return result
+
