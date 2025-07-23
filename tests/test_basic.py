@@ -11,3 +11,4 @@ def test_audit_record():
     e = record('test_action', actor='pytest', details={'ok': True})
     assert e['action'] == 'test_action'
     assert e['actor'] == 'pytest'
+
