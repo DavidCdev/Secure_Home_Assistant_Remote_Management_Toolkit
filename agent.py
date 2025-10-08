@@ -58,3 +58,4 @@ class Agent:
 
     def stop(self):
         self._stop = True
+
