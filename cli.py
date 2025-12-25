@@ -119,3 +119,4 @@ def generate_readme(ctx, output):
 
 if __name__ == '__main__':
     cli()
+
